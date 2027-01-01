@@ -34,6 +34,8 @@ jobs:
           TMP="$RUNNER_TEMP/sync"
           mkdir -p "$TMP"
           cp SKILL.md "$TMP/SKILL.md"
+          mkdir -p "$TMP/creating-analysis-projects"
+          cp creating-analysis-projects/SKILL.md "$TMP/creating-analysis-projects/SKILL.md"
           cp .gitattributes "$TMP/gitattributes"
           cp .github/workflows/sync-upstream.yml "$TMP/sync-upstream.yml"
 
@@ -43,6 +45,8 @@ jobs:
 
           # Re-apply the fork's collective CC Switch customizations on top of upstream.
           cp "$TMP/SKILL.md" SKILL.md
+          mkdir -p creating-analysis-projects
+          cp "$TMP/creating-analysis-projects/SKILL.md" creating-analysis-projects/SKILL.md
           cp "$TMP/gitattributes" .gitattributes
           mkdir -p .github/workflows
           cp "$TMP/sync-upstream.yml" .github/workflows/sync-upstream.yml
