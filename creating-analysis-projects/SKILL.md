@@ -280,7 +280,8 @@ Then un-ignore only those placeholders in the root `.gitignore`:
 ```gitignore
 # Ignore everything
 *
-*/
+!*/
+!.gitignore
 
 # Whitelist: tracked code and docs
 !scripts/
